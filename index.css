@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #FAF7F0;
+  color: #222B36;
+  font-feature-settings: 'liga' 1, 'kern' 1;
+}
+
+::selection {
+  background-color: #E7CD8F;
+  color: #0C2340;
+}
+
+:focus-visible {
+  outline: 2px solid #BC8F4A;
+  outline-offset: 3px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Editorial running-rule used along section edges as a signature device */
+.spine-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.font-display-italic {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+}
